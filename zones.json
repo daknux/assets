@@ -6466,5 +6466,13 @@
     "url": "{HTML_URL}/635.html",
     "author": "Ncase",
     "authorLink": "https://ncase.itch.io/wbwwb"
+  },
+   {
+    "id": 636,
+    "name": "DELTARUNE Fight Simulator",
+    "cover": "{COVER_URL}/636.png",
+    "url": "{HTML_URL}/636.html",
+    "author": "puskeviii",
+    "authorLink": "https://deltarunesim.com/"
   }
 ]
