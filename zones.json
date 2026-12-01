@@ -6474,5 +6474,16 @@
     "url": "{HTML_URL}/636.html",
     "author": "puskeviii",
     "authorLink": "https://deltarunesim.com/"
+  },
+   {
+    "id": 637,
+    "name": "10 Bullets",
+    "cover": "{COVER_URL}/637.png",
+    "url": "{HTML_URL}/637.html",
+    "author": "Michel Gerard",
+    "authorLink": "https://www.kongregate.com/en/games/sushistory/10-bullets",
+    "special": [
+      "flash"
+    ]
   }
 ]
