@@ -6485,5 +6485,16 @@
     "special": [
       "flash"
     ]
+  },
+  {
+    "id": 638,
+    "name": "Sonic 3 Resort Island",
+    "cover": "{COVER_URL}/638.png",
+    "url": "{HTML_URL}/638.html",
+    "author": "Sketch The Cow",
+    "authorLink": "https://archive.org/details/Sonic_the_hedgehog_3_Resort_Island_Demo",
+    "special": [
+      "emulator"
+    ]
   }
 ]
