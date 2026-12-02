@@ -6518,5 +6518,13 @@
     "special": [
       "emulator"
     ]
+  },
+   {
+    "id": 641,
+    "name": "Penguin Diner",
+    "cover": "{COVER_URL}/641.png",
+    "url": "{HTML_URL}/641.html",
+    "author": "2Dplay, BigWig",
+    "authorLink": "https://www.coolmathgames.com/0-penguin-diner"
   }
 ]
