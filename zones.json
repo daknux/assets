@@ -6526,5 +6526,16 @@
     "url": "{HTML_URL}/641.html",
     "author": "2Dplay, BigWig",
     "authorLink": "https://www.coolmathgames.com/0-penguin-diner"
+  },
+  {
+    "id": 642,
+    "name": "Cry of Fear",
+    "cover": "{COVER_URL}/642.png",
+    "url": "{HTML_URL}/642.html",
+    "author": "Team Psykskallar",
+    "authorLink": "https://store.steampowered.com/app/223710/Cry_of_Fear/",
+    "special": [
+      "port"
+    ]
   }
 ]
