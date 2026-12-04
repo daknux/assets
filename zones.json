@@ -6537,5 +6537,41 @@
     "special": [
       "port"
     ]
+  },
+  {
+    "id": 643,
+    "name": "NBA Jam Tournament Edition",
+    "cover": "{COVER_URL}/643.png",
+    "url": "{HTML_URL}/643.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)#Tournament_Edition",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 644,
+    "name": "Ultimate Mortal Kombat 3",
+    "cover": "{COVER_URL}/644.png",
+    "url": "{HTML_URL}/644.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
+  },
+  {
+    "id": 645,
+    "name": "Marvel vs Capcom Clash of Super Heroes",
+    "cover": "{COVER_URL}/645.png",
+    "url": "{HTML_URL}/645.html",
+    "author": "Capcom",
+    "authorLink": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom:_Clash_of_Super_Heroes",
+    "special": [
+      "emulator", 
+      "Arcade"
+    ]
   }
 ]
