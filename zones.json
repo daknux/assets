@@ -6573,5 +6573,13 @@
       "emulator", 
       "Arcade"
     ]
+  },
+  {
+    "id": 646,
+    "name": "Undyne the Undying [Hard mode]",
+    "cover": "{COVER_URL}/646.png",
+    "url": "{HTML_URL}/646.html",
+    "author": "chara-YTsab",
+    "authorLink": "https://turbowarp.org/747957822"
   }
 ]
