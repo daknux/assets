@@ -6834,7 +6834,7 @@
       "nds"
     ]
   },
-   {
+  {
     "id": 668,
     "name": "FIFA Street 2",
     "cover": "{COVER_URL}/668.png",
@@ -6857,13 +6857,24 @@
       "tools"
     ]
   },
-   {
+  {
     "id": 670,
     "name": "Natural Disaster Survival (Ro16)",
     "cover": "{COVER_URL}/670.png",
     "url": "{HTML_URL}/670.html",
     "author": "Roblox, Stickmasterluke, Ro16",
     "authorLink": "https://www.roblox.com/games/189707/Natural-Disaster-Survival",
+    "special": [
+      "port"
+    ]
+  },
+  {
+    "id": 671,
+    "name": "DELTARUNE: Lightners Live Plus",
+    "cover": "{COVER_URL}/671.png",
+    "url": "{HTML_URL}/671.html",
+    "author": "EzioEagle, Camzzz",
+    "authorLink": "https://ezioeagle.itch.io/lightners-live-plus",
     "special": [
       "port"
     ]
