@@ -6581,5 +6581,269 @@
     "url": "{HTML_URL}/646.html",
     "author": "chara-YTsab",
     "authorLink": "https://turbowarp.org/747957822"
+  },
+  {
+    "id": 647,
+    "name": "MegaMan 2",
+    "cover": "{COVER_URL}/647.png",
+    "url": "{HTML_URL}/647.html",
+    "author": "Capcom",
+    "authorLink": "https://www.capcom.com/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 648,
+    "name": "MegaMan 3",
+    "cover": "{COVER_URL}/648.png",
+    "url": "{HTML_URL}/648.html",
+    "author": "Capcom",
+    "authorLink": "https://www.capcom.com/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 649,
+    "name": "MegaMan 4",
+    "cover": "{COVER_URL}/649.png",
+    "url": "{HTML_URL}/649.html",
+    "author": "Capcom",
+    "authorLink": "https://www.capcom.com/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 650,
+    "name": "MegaMan 5",
+    "cover": "{COVER_URL}/650.png",
+    "url": "{HTML_URL}/650.html",
+    "author": "Capcom",
+    "authorLink": "https://www.capcom.com/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 651,
+    "name": "MegaMan 6",
+    "cover": "{COVER_URL}/651.png",
+    "url": "{HTML_URL}/651.html",
+    "author": "Capcom",
+    "authorLink": "https://www.capcom.com/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+   {
+    "id": 652,
+    "name": "Sonic Rush",
+    "cover": "{COVER_URL}/652.png",
+    "url": "{HTML_URL}/652.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+   {
+    "id": 653,
+    "name": "Sonic Rush Adventure",
+    "cover": "{COVER_URL}/653.png",
+    "url": "{HTML_URL}/653.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+   {
+    "id": 654,
+    "name": "Sonic Colors (DS)",
+    "cover": "{COVER_URL}/654.png",
+    "url": "{HTML_URL}/654.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 655,
+    "name": "NBA Live 2000",
+    "cover": "{COVER_URL}/655.png",
+    "url": "{HTML_URL}/655.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+  {
+    "id": 656,
+    "name": "NBA Live 2001",
+    "cover": "{COVER_URL}/656.png",
+    "url": "{HTML_URL}/656.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+  {
+    "id": 657,
+    "name": "NBA Live 2003",
+    "cover": "{COVER_URL}/657.png",
+    "url": "{HTML_URL}/657.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+  {
+    "id": 658,
+    "name": "Need For Speed",
+    "cover": "{COVER_URL}/658.png",
+    "url": "{HTML_URL}/658.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+  {
+    "id": 659,
+    "name": "Need For Speed 2",
+    "cover": "{COVER_URL}/659.png",
+    "url": "{HTML_URL}/659.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+  {
+    "id": 660,
+    "name": "Need For Speed 3",
+    "cover": "{COVER_URL}/660.png",
+    "url": "{HTML_URL}/660.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+  {
+    "id": 661,
+    "name": "Tony Hawk's Pro Skater",
+    "cover": "{COVER_URL}/661.png",
+    "url": "{HTML_URL}/661.html",
+    "author": "Activision",
+    "authorLink": "https://www.activision.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+  {
+    "id": 662,
+    "name": "Tony Hawk's Pro Skater 4 (GBA)",
+    "cover": "{COVER_URL}/662.png",
+    "url": "{HTML_URL}/662.html",
+    "author": "Activision",
+    "authorLink": "https://www.activision.com/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 663,
+    "name": "Tony Hawk's Pro Skater Underground (GBA)",
+    "cover": "{COVER_URL}/663.png",
+    "url": "{HTML_URL}/663.html",
+    "author": "Activision",
+    "authorLink": "https://www.activision.com/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+   {
+    "id": 664,
+    "name": "Crash Bandicoot 3: Warped",
+    "cover": "{COVER_URL}/664.png",
+    "url": "{HTML_URL}/664.html",
+    "author": "Naughty Dog, Universal Interactive Studios, Sony Computer Entertainment, Activision",
+    "authorLink": "https://www.naughtydog.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+   {
+    "id": 665,
+    "name": "Crash Team Racing",
+    "cover": "{COVER_URL}/665.png",
+    "url": "{HTML_URL}/665.html",
+    "author": "Naughty Dog, Universal Interactive Studios, Sony Computer Entertainment, Activision",
+    "authorLink": "https://www.naughtydog.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+    {
+    "id": 666,
+    "name": "Ben 10 Omniverse (DS)",
+    "cover": "{COVER_URL}/666.png",
+    "url": "{HTML_URL}/666.html",
+    "author": "D3 Publisher, Bandai Namco Games",
+    "authorLink": "https://bandainamco-am.co.jp/",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 667,
+    "name": "Cory in the House",
+    "cover": "{COVER_URL}/667.png",
+    "url": "{HTML_URL}/667.html",
+    "author": "Disney Interactive Studios",
+    "authorLink": "https://disneyexperiences.com/",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+   {
+    "id": 668,
+    "name": "FIFA Street 2",
+    "cover": "{COVER_URL}/668.png",
+    "url": "{HTML_URL}/668.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "nds"
+    ]
   }
 ]
