@@ -6871,9 +6871,9 @@
   {
     "id": 671,
     "name": "DELTARUNE: Lightners Live Plus",
-    "cover": "{COVER_URL}/671.png",
+    "cover": "{COVER_URL}/671-f.png",
     "url": "{HTML_URL}/671.html",
-    "author": "EzioEagle, Camzzz",
+    "author": "EzioEagle",
     "authorLink": "https://ezioeagle.itch.io/lightners-live-plus",
     "special": [
       "port"
