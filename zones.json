@@ -6856,5 +6856,16 @@
     "special": [
       "tools"
     ]
+  },
+   {
+    "id": 670,
+    "name": "Natural Disaster Survival (Ro16)",
+    "cover": "{COVER_URL}/670.png",
+    "url": "{HTML_URL}/670.html",
+    "author": "Roblox, Stickmasterluke, Ro16",
+    "authorLink": "https://www.roblox.com/games/189707/Natural-Disaster-Survival",
+    "special": [
+      "port"
+    ]
   }
 ]
