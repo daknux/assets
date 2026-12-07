@@ -6845,5 +6845,16 @@
       "emulator",
       "nds"
     ]
+  },
+  {
+    "id": 669,
+    "name": "HTML Editor",
+    "cover": "{COVER_URL}/669.png",
+    "url": "{HTML_URL}/669.html",
+    "author": "Daknux",
+    "authorLink": "https://daknux.github.io/",
+    "special": [
+      "tools"
+    ]
   }
 ]
