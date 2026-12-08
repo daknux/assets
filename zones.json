@@ -6878,5 +6878,27 @@
     "special": [
       "port"
     ]
+  },
+   {
+    "id": 672,
+    "name": "Sonic 1 XL",
+    "cover": "{COVER_URL}/672.png",
+    "url": "{HTML_URL}/672.html",
+    "author": "Juukana",
+    "authorLink": "https://www.romhacking.net/hacks/10482/",
+    "special": [
+      "emulator"
+    ]
+  },
+     {
+    "id": 673,
+    "name": "Sonic 2 XL",
+    "cover": "{COVER_URL}/673.png",
+    "url": "{HTML_URL}/673.html",
+    "author": "Captain Bozo, Ranger",
+    "authorLink": "https://www.romhacking.net/hacks/1027/",
+    "special": [
+      "emulator"
+    ]
   }
 ]
