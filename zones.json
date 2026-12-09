@@ -6900,5 +6900,61 @@
     "special": [
       "emulator"
     ]
+  },
+  {
+    "id": 674,
+    "name": "Coreball",
+    "cover": "{COVER_URL}/674.png",
+    "url": "{HTML_URL}/674.html",
+    "author": "Ben Vinegar",
+    "authorLink": "https://benv.ca/"
+  },
+   {
+    "id": 675,
+    "name": "Castlevania Circle of the Moon",
+    "cover": "{COVER_URL}/675.png",
+    "url": "{HTML_URL}/675.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 676,
+    "name": "Castlevania Aria of Sorrow",
+    "cover": "{COVER_URL}/676.png",
+    "url": "{HTML_URL}/676.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 677,
+    "name": "Castlevania Harmony of Dissonance",
+    "cover": "{COVER_URL}/677.png",
+    "url": "{HTML_URL}/677.html",
+    "author": "Konami",
+    "authorLink": "https://www.nintendo.com/us/store/products/castlevania-advance-collection-switch/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 678,
+    "name": "Castlevania Dawn of Sorrow",
+    "cover": "{COVER_URL}/678.png",
+    "url": "{HTML_URL}/678.html",
+    "author": "Konami",
+    "authorLink": "https://www.gamestop.com/video-games/nds/products/castlevania-dawn-of-sorrow---nintendo-ds/10037570.html",
+    "special": [
+      "emulator",
+      "nds"
+    ]
   }
 ]
