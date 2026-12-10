@@ -6967,5 +6967,39 @@
     "special": [
       "incbox"
     ]
+  },
+   {
+    "id": 680,
+    "name": "Rocket League",
+    "cover": "{COVER_URL}/680.png",
+    "url": "{HTML_URL}/680.html",
+    "author": "Psyonix",
+    "authorLink": "https://www.rocketleague.com/",
+    "special": [
+      "port"
+    ]
+  },
+   {
+    "id": 681,
+    "name": "Iron Snout",
+    "cover": "{COVER_URL}/681.png",
+    "url": "{HTML_URL}/681.html",
+    "author": "SnoutUp",
+    "authorLink": "https://snoutup.com/",
+    "special": [
+      "HTML"
+    ]
+  },
+   {
+    "id": 682,
+    "name": "Exit Path",
+    "cover": "{COVER_URL}/682.png",
+    "url": "{HTML_URL}/682.html",
+    "author": "jmtb02",
+    "authorLink": "https://armorgames.com/play/5917/exit-path",
+    "special": [
+      "emulator",
+      "flash"
+    ]
   }
 ]
