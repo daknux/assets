@@ -6956,5 +6956,16 @@
       "emulator",
       "nds"
     ]
+  },
+      {
+    "id": 679,
+    "name": "Sprunki Plushies Treatment",
+    "cover": "{COVER_URL}/679.png",
+    "url": "{HTML_URL}/679.html",
+    "author": "King Banana",
+    "authorLink": "https://www.cocrea.world/@KingRockBanana",
+    "special": [
+      "incbox"
+    ]
   }
 ]
