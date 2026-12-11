@@ -694,7 +694,8 @@
     "author": "Bit Managers, Light and Shadow Productions",
     "authorLink": "https://en.wikipedia.org/wiki/Bit_Managers/",
     "special": [
-      "emulator"
+      "emulator",
+      "gb"
     ]
   },
   {
@@ -7000,6 +7001,18 @@
     "special": [
       "emulator",
       "flash"
+    ]
+  },
+   {
+    "id": 683,
+    "name": "Shantae",
+    "cover": "{COVER_URL}/683.png",
+    "url": "{HTML_URL}/683.html",
+    "author": "WayForward, Capcom",
+    "authorLink": "https://www.capcom.com/",
+    "special": [
+      "emulator",
+      "gb"
     ]
   }
 ]
