@@ -6986,10 +6986,7 @@
     "cover": "{COVER_URL}/681.png",
     "url": "{HTML_URL}/681.html",
     "author": "SnoutUp",
-    "authorLink": "https://snoutup.com/",
-    "special": [
-      "HTML"
-    ]
+    "authorLink": "https://snoutup.com/"
   },
    {
     "id": 682,
@@ -6999,7 +6996,6 @@
     "author": "jmtb02",
     "authorLink": "https://armorgames.com/play/5917/exit-path",
     "special": [
-      "emulator",
       "flash"
     ]
   },
@@ -7013,6 +7009,17 @@
     "special": [
       "emulator",
       "gb"
+    ]
+  },
+  {
+    "id": 684,
+    "name": "Sonic the Hedgehog: CHEAP IMITATION",
+    "cover": "{COVER_URL}/684.png",
+    "url": "{HTML_URL}/684.html",
+    "author": "Forkmeister",
+    "authorLink": "https://sonicresearch.org/community/index.php?threads/sonic-the-hedgehog-cheap-imitation-boss-hack.7526/",
+    "special": [
+      "emulator"
     ]
   }
 ]
