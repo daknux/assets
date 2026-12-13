@@ -7021,5 +7021,16 @@
     "special": [
       "emulator"
     ]
+  },
+    {
+    "id": 685,
+    "name": "Sprunki Green Graveyard",
+    "cover": "{COVER_URL}/685.png",
+    "url": "{HTML_URL}/685.html",
+    "author": "TheoAguiar06",
+    "authorLink": "https://penguinmod.com/profile?user=theoaguiar06",
+    "special": [
+      "incbox"
+    ]
   }
 ]
