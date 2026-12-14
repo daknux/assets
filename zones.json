@@ -7065,5 +7065,41 @@
     "special": [
       "incbox"
     ]
+  },
+   {
+    "id": 689,
+    "name": "Sonic Advance",
+    "cover": "{COVER_URL}/689.png",
+    "url": "{HTML_URL}/689.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+   {
+    "id": 690,
+    "name": "Sonic Advance 2",
+    "cover": "{COVER_URL}/690.png",
+    "url": "{HTML_URL}/690.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+   {
+    "id": 691,
+    "name": "Sonic Advance 3",
+    "cover": "{COVER_URL}/691.png",
+    "url": "{HTML_URL}/691.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
   }
 ]
