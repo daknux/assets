@@ -7054,5 +7054,16 @@
     "special": [
       "port"
     ]
+  },
+  {
+    "id": 688,
+    "name": "Vocaloidbox Sprunki Want To Be Cremated",
+    "cover": "{COVER_URL}/688.png",
+    "url": "{HTML_URL}/688.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/sprunki-want-to-be-cremated",
+    "special": [
+      "incbox"
+    ]
   }
 ]
