@@ -7101,5 +7101,52 @@
       "emulator",
       "gba"
     ]
+  },
+     {
+    "id": 692,
+    "name": "WWF No Mercy",
+    "cover": "{COVER_URL}/692.png",
+    "url": "{HTML_URL}/692.html",
+    "author": "THQ",
+    "authorLink": "https://thqnordic.com/",
+    "special": [
+      "emulator",
+      "n64"
+    ]
+  },
+    {
+    "id": 693,
+    "name": "QWOP",
+    "cover": "{COVER_URL}/693.png",
+    "url": "{HTML_URL}/693.html",
+    "author": "Bennett Foddy",
+    "authorLink": "https://poki.com/en/g/qwop",
+    "special": [
+      "flash"
+    ]
+  },
+    {
+    "id": 694,
+    "name": "Crash Bandicoot: The Huge Adventure",
+    "cover": "{COVER_URL}/694.png",
+    "url": "{HTML_URL}/694.html",
+    "author": "Vicarious Visions, Universal Interactive",
+    "authorLink": "https://blizzard.com/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+    {
+    "id": 695,
+    "name": "Crazy Taxi: Catch a Ride",
+    "cover": "{COVER_URL}/695.png",
+    "url": "{HTML_URL}/695.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
   }
 ]
