@@ -7148,5 +7148,53 @@
       "emulator",
       "gba"
     ]
+  },
+      {
+    "id": 696,
+    "name": "Jet Grind Radio",
+    "cover": "{COVER_URL}/696.png",
+    "url": "{HTML_URL}/696.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+      {
+    "id": 697,
+    "name": "Dragon Ball Origin",
+    "cover": "{COVER_URL}/697.png",
+    "url": "{HTML_URL}/697.html",
+    "author": "Atari",
+    "authorLink": "https://atari.com/",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 698,
+    "name": "Dragon Ball Origin 2",
+    "cover": "{COVER_URL}/698.png",
+    "url": "{HTML_URL}/698.html",
+    "author": "Atari",
+    "authorLink": "https://atari.com/",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+  },
+  {
+    "id": 699,
+    "name": "Dragon Ball Z: Attack of the Saiyans",
+    "cover": "{COVER_URL}/699.png",
+    "url": "{HTML_URL}/699.html",
+    "author": "Bandai Namco Games",
+    "authorLink": "https://bandainamco-am.co.jp/",
+    "special": [
+      "emulator",
+      "nds"
+    ]
   }
 ]
