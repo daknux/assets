@@ -7196,5 +7196,16 @@
       "emulator",
       "nds"
     ]
+  },
+    {
+    "id": 700,
+    "name": "Sprunki: Crazy's Realm Remake",
+    "cover": "{COVER_URL}/700.png",
+    "url": "{HTML_URL}/700.html",
+    "author": "crazyiwascrazyonceha",
+    "authorLink": "https://incredibox-sprunki-pyramixed-fanon.fandom.com/wiki/Crazyiwascrazyonceha",
+    "special": [
+      "incbox"
+    ]
   }
 ]
