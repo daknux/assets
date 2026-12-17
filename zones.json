@@ -7207,5 +7207,49 @@
     "special": [
       "incbox"
     ]
+  },
+   {
+    "id": 701,
+    "name": "Fatal Fury: First Contact",
+    "cover": "{COVER_URL}/701.png",
+    "url": "{HTML_URL}/701.html",
+    "author": "SNK",
+    "authorLink": "https://www.snk-corp.co.jp/us/",
+    "special": [
+      "emulator"
+    ]
+  },
+  {
+    "id": 701,
+    "name": "Fatal Fury: First Contact",
+    "cover": "{COVER_URL}/701.png",
+    "url": "{HTML_URL}/701.html",
+    "author": "SNK",
+    "authorLink": "https://www.snk-corp.co.jp/us/",
+    "special": [
+      "emulator"
+    ]
+  },
+  {
+    "id": 702,
+    "name": "Metal Slug: 1st Mission",
+    "cover": "{COVER_URL}/702.png",
+    "url": "{HTML_URL}/702.html",
+    "author": "SNK",
+    "authorLink": "https://www.snk-corp.co.jp/us/",
+    "special": [
+      "emulator"
+    ]
+  },
+   {
+    "id": 703,
+    "name": "Metal Slug: 1st Mission",
+    "cover": "{COVER_URL}/703.png",
+    "url": "{HTML_URL}/703.html",
+    "author": "SNK",
+    "authorLink": "https://www.snk-corp.co.jp/us/",
+    "special": [
+      "emulator"
+    ]
   }
 ]
