@@ -7248,5 +7248,16 @@
     "url": "{HTML_URL}/704-ff.html",
     "author": "DAKNUX",
     "authorLink": "https://daknux.github.io/"
+  },
+     {
+    "id": 703,
+    "name": "Sonic Virtual Adventure",
+    "cover": "{COVER_URL}/703.png",
+    "url": "{HTML_URL}/703.html",
+    "author": "Ladego Team",
+    "authorLink": "https://shc.zone/vault/",
+    "special": [
+      "emulator"
+    ]
   }
 ]
