@@ -7240,5 +7240,13 @@
     "special": [
       "emulator"
     ]
+  },
+   {
+    "id": 704,
+    "name": "Test Placeholder",
+    "cover": "{COVER_URL}/704.png",
+    "url": "{HTML_URL}/704.html",
+    "author": "DAKNUX",
+    "authorLink": "https://daknux.github.io/"
   }
 ]
