@@ -7249,7 +7249,7 @@
     "author": "Vardan Aleksanyan",
     "authorLink": "https://www.crazygames.com/game/striker-dummies"
   },
-     {
+  {
     "id": 705,
     "name": "Sonic Virtual Adventure",
     "cover": "{COVER_URL}/705.png",
@@ -7259,5 +7259,21 @@
     "special": [
       "emulator"
     ]
+  },
+  {
+    "id": 706,
+    "name": "Princess Sakura's Eternal Battle",
+    "cover": "{COVER_URL}/706.png",
+    "url": "{HTML_URL}/706.html",
+    "author": "Curiouser Kate",
+    "authorLink": "https://curiouser-kate.itch.io/princess-sakuras-eternal-battle"
+  },
+  {
+    "id": 707,
+    "name": "Gilla (Clone)",
+    "cover": "{COVER_URL}/707.png",
+    "url": "{HTML_URL}/707.html",
+    "author": "Chase, Kaos_Modder",
+    "authorLink": "https://websim.com/@_1_/gilla-webxr"
   }
 ]
