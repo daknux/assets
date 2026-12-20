@@ -7286,5 +7286,146 @@
     "special": [
       "flash"
     ]
+  },
+  {
+    "id": 709,
+    "name": "Mat Hoffman's Pro BMX 2",
+    "cover": "{COVER_URL}/709.png",
+    "url": "{HTML_URL}/709.html",
+    "author": "Activison",
+    "authorLink": "https://www.activision.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 710,
+    "name": "Max Payne",
+    "cover": "{COVER_URL}/710.png",
+    "url": "{HTML_URL}/710.html",
+    "author": "Mobius Entertainment, Rockstar Games",
+    "authorLink": "https://www.rockstargames.com/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 711,
+    "name": "Puyo Puyo Fever",
+    "cover": "{COVER_URL}/711.png",
+    "url": "{HTML_URL}/711.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 712,
+    "name": "Sonic Battle",
+    "cover": "{COVER_URL}/712.png",
+    "url": "{HTML_URL}/712.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+  {
+    "id": 713,
+    "name": "Final Fantasy 2",
+    "cover": "{COVER_URL}/713.png",
+    "url": "{HTML_URL}/713.html",
+    "author": "Square Enix",
+    "authorLink": "https://www.square-enix.com/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+   {
+    "id": 714,
+    "name": "Final Fantasy 3",
+    "cover": "{COVER_URL}/714.png",
+    "url": "{HTML_URL}/714.html",
+    "author": "Square Enix",
+    "authorLink": "https://www.square-enix.com/",
+    "special": [
+      "emulator",
+      "nes"
+    ]
+  },
+  {
+    "id": 715,
+    "name": "Final Fantasy 4",
+    "cover": "{COVER_URL}/715.png",
+    "url": "{HTML_URL}/715.html",
+    "author": "Square Enix",
+    "authorLink": "https://www.square-enix.com/",
+    "special": [
+      "emulator"
+    ]
+  },
+  {
+    "id": 716,
+    "name": "Final Fantasy 6",
+    "cover": "{COVER_URL}/716.png",
+    "url": "{HTML_URL}/716.html",
+    "author": "Square Enix",
+    "authorLink": "https://www.square-enix.com/",
+    "special": [
+      "emulator"
+    ]
+  },
+  {
+    "id": 717,
+    "name": "Secret of Mana",
+    "cover": "{COVER_URL}/717.png",
+    "url": "{HTML_URL}/717.html",
+    "author": "Square Enix",
+    "authorLink": "https://www.square-enix.com/",
+    "special": [
+      "emulator"
+    ]
+  },
+  {
+    "id": 718,
+    "name": "Conker's Bad Fur Day",
+    "cover": "{COVER_URL}/718.png",
+    "url": "{HTML_URL}/718.html",
+    "author": "Rare",
+    "authorLink": "https://www.rare.co.uk/",
+    "special": [
+      "emulator",
+      "n64"
+    ]
+  },
+  {
+    "id": 719,
+    "name": "Banjo-Kazooie",
+    "cover": "{COVER_URL}/719.png",
+    "url": "{HTML_URL}/719.html",
+    "author": "Rare",
+    "authorLink": "https://www.rare.co.uk/",
+    "special": [
+      "emulator",
+      "n64"
+    ]
+  },
+  {
+    "id": 720,
+    "name": "Banjo-Tooie",
+    "cover": "{COVER_URL}/719.png",
+    "url": "{HTML_URL}/719.html",
+    "author": "Rare",
+    "authorLink": "https://www.rare.co.uk/",
+    "special": [
+      "emulator",
+      "n64"
+    ]
   }
 ]
