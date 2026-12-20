@@ -7275,5 +7275,16 @@
     "url": "{HTML_URL}/707.html",
     "author": "Chase, Kaos_Modder",
     "authorLink": "https://websim.com/@_1_/gilla-webxr"
+  },
+   {
+    "id": 708,
+    "name": "Tails: Cosmic Rush",
+    "cover": "{COVER_URL}/708.png",
+    "url": "{HTML_URL}/708.html",
+    "author": "TheBlox",
+    "authorLink": "https://www.newgrounds.com/portal/view/448824",
+    "special": [
+      "flash"
+    ]
   }
 ]
