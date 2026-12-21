@@ -7427,5 +7427,16 @@
       "emulator",
       "n64"
     ]
+  },
+  {
+    "id": 721,
+    "name": "chargo^3(e)³ extend 6x9",
+    "cover": "{COVER_URL}/721.png",
+    "url": "{HTML_URL}/721.html",
+    "author": "sprunkphase",
+    "authorLink": "https://gamebanana.com/mods/754668",
+    "special": [
+      "port"
+    ]
   }
 ]
