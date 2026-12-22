@@ -7526,5 +7526,53 @@
     "special": [
       "incbox"
     ]
+  },
+  {
+    "id": 730,
+    "name": "Terraria",
+    "cover": "{COVER_URL}/730.png",
+    "url": "{HTML_URL}/730.html",
+    "author": "Re-Logic, Mercury Workshop",
+    "authorLink": "https://terraria.org/",
+    "featured": true,
+    "special": [
+      "port"
+    ]
+  },
+    {
+    "id": 731,
+    "name": "007 Nightfire",
+    "cover": "{COVER_URL}/731.png",
+    "url": "{HTML_URL}/731.html",
+    "author": "Electronic Arts",
+    "authorLink": "https://www.ea.com/",
+    "special": [
+      "emulator",
+      "gba"
+    ]
+  },
+    {
+    "id": 732,
+    "name": "Crash Bash",
+    "cover": "{COVER_URL}/732.png",
+    "url": "{HTML_URL}/732.html",
+    "author": "Eurocom Entertainment Software, Cerny Games, Sony Computer Entertainment, Universal Interactive",
+    "authorLink": "https://blizzard.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+    {
+    "id": 733,
+    "name": "Sonic Triple Trouble",
+    "cover": "{COVER_URL}/733.png",
+    "url": "{HTML_URL}/733.html",
+    "author": "SEGA",
+    "authorLink": "https://sega.com",
+    "special": [
+      "emulator",
+      "gg"
+    ]
   }
 ]
