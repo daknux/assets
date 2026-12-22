@@ -7438,5 +7438,93 @@
     "special": [
       "port"
     ]
+  },
+  {
+    "id": 722,
+    "name": "Sprunki Girl A",
+    "cover": "{COVER_URL}/722.png",
+    "url": "{HTML_URL}/722.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/ib-sprunki-girl-a",
+    "special": [
+      "incbox"
+    ]
+  },
+  {
+    "id": 723,
+    "name": "Sprunki Looping the Rooms",
+    "cover": "{COVER_URL}/723.png",
+    "url": "{HTML_URL}/723.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/sprunki-looping-the-rooms",
+    "special": [
+      "incbox"
+    ]
+  },
+  {
+    "id": 724,
+    "name": "Sprunki Mesmerizer",
+    "cover": "{COVER_URL}/724.png",
+    "url": "{HTML_URL}/724.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/vocaloidbox-mesmerizer",
+    "special": [
+      "incbox"
+    ]
+  },
+  {
+    "id": 725,
+    "name": "Sprunki Bad Apple",
+    "cover": "{COVER_URL}/725.png",
+    "url": "{HTML_URL}/725.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/sprunki-bad-apple",
+    "special": [
+      "incbox"
+    ]
+  },
+  {
+    "id": 726,
+    "name": "Sprunki Levan Polkka",
+    "cover": "{COVER_URL}/726.png",
+    "url": "{HTML_URL}/726.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/sprunki-levan-polkka",
+    "special": [
+      "incbox"
+    ]
+  },
+  {
+    "id": 727,
+    "name": "TOUHOUBOX Sprunki Flowering night",
+    "cover": "{COVER_URL}/727.png",
+    "url": "{HTML_URL}/727.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/sprunki-flowering-night",
+    "special": [
+      "incbox"
+    ]
+  },
+  {
+    "id": 728,
+    "name": "Incredibox Kats",
+    "cover": "{COVER_URL}/728.png",
+    "url": "{HTML_URL}/728.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/incredibox-kats",
+    "special": [
+      "incbox"
+    ]
+  },
+  {
+    "id": 729,
+    "name": "Sprunki Night of Knights",
+    "cover": "{COVER_URL}/729.png",
+    "url": "{HTML_URL}/729.html",
+    "author": "Vibegtag",
+    "authorLink": "https://vibegtag.itch.io/sprunki-night-of-knights",
+    "special": [
+      "incbox"
+    ]
   }
 ]
