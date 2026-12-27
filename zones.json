@@ -7608,5 +7608,16 @@
       "emulator", 
       "Arcade"
     ]
+  },
+    {
+    "id": 737,
+    "name": "Hurricane Outbreak",
+    "cover": "{COVER_URL}/737.png",
+    "url": "{HTML_URL}/737.html",
+    "author": "Nostrovia, Inc",
+    "authorLink": "https://www.nostroviacorp.com/",
+    "special": [
+      "port"
+    ]
   }
 ]
