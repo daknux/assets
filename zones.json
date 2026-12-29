@@ -7619,5 +7619,13 @@
     "special": [
       "port"
     ]
+  },
+   {
+    "id": 738,
+    "name": "CATASTROPHE CROW!",
+    "cover": "{COVER_URL}/738.png",
+    "url": "{HTML_URL}/738.html",
+    "author": "OPUS LEGACY",
+    "authorLink": "https://opuslegacy.itch.io/play-catastrophe-crow"
   }
 ]
