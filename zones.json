@@ -7627,5 +7627,41 @@
     "url": "{HTML_URL}/738.html",
     "author": "OPUS LEGACY",
     "authorLink": "https://opuslegacy.itch.io/play-catastrophe-crow"
-  }
+  },
+  {
+    "id": 739,
+    "name": "NBA Hang Time",
+    "cover": "{COVER_URL}/739.png",
+    "url": "{HTML_URL}/739.html",
+    "author": "Midway",
+    "authorLink": "https://en.wikipedia.org/wiki/NBA_Hangtime",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+{
+    "id": 740,
+    "name": "Final Fantasy Tactics",
+    "cover": "{COVER_URL}/740.png",
+    "url": "{HTML_URL}/740.html",
+    "author": "Square Enix",
+    "authorLink": "https://www.square-enix.com/",
+    "special": [
+      "emulator",
+      "psx"
+    ]
+  },
+{
+    "id": 741,
+    "name": "Call of Duty: World at War",
+    "cover": "{COVER_URL}/741.png",
+    "url": "{HTML_URL}/741.html",
+    "author": "Activision",
+    "authorLink": "https://www.activision.com/",
+    "special": [
+      "emulator",
+      "nds"
+    ]
+}
 ]
