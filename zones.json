@@ -7663,5 +7663,35 @@
       "emulator",
       "nds"
     ]
-}
+},
+    {
+    "id": 742,
+    "name": "Sprunki Moch Treatment",
+    "cover": "{COVER_URL}/742.png",
+    "url": "{HTML_URL}/742.html",
+    "author": "arkadewanto",
+    "authorLink": "https://arkadewanto.itch.io/sprunki-moch-treatment",
+    "special": [
+      "incbox"
+    ]
+  },
+      {
+    "id": 743,
+    "name": "Casualties: Unknown",
+    "cover": "{COVER_URL}/743.png",
+    "url": "{HTML_URL}/743.html",
+    "author": "Orsoniks, Oro Interactive",
+    "authorLink": "https://store.steampowered.com/app/4576490/Casualties_Unknown/",
+    "special": [
+      "port"
+    ]
+  },
+    {
+    "id": 744,
+    "name": "Retro Bowl Ultimate",
+    "cover": "{COVER_URL}/744.png",
+    "url": "{HTML_URL}/744.html",
+    "author": "TFM, Jaxson Bunch, Nepeta",
+    "authorLink": "https://github.com/jaxsonbunch/retro-bowl-modded"
+  }
 ]
