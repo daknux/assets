@@ -6340,7 +6340,7 @@
     "author": "rujogames",
     "authorLink": "https://rujogames.itch.io/a-small-world-cup"
   },
-   {
+  {
     "id": 622,
     "name": "Treacherous Trials",
     "cover": "{COVER_URL}/622.png",
@@ -6348,7 +6348,7 @@
     "author": "Colon",
     "authorLink": "https://gdcolon.itch.io/treacheroustrials"
   },
-   {
+  {
     "id": 623,
     "name": "Treacherous Trials Plus",
     "cover": "{COVER_URL}/623.png",
@@ -6356,7 +6356,7 @@
     "author": "FoxSylv",
     "authorLink": "https://foxsylv.itch.io/treacheroustrialsplus"
   },
-     {
+  {
     "id": 624,
     "name": "MEGACHESS",
     "cover": "{COVER_URL}/624.png",
@@ -6399,7 +6399,7 @@
     "author": "stargloom",
     "authorLink": "https://starsuar.itch.io/deltarune-halloween-special"
   },
-   {
+  {
     "id": 629,
     "name": "Pac-Man Collection",
     "cover": "{COVER_URL}/629.png",
@@ -6411,7 +6411,7 @@
       "gba"
     ]
   },
-   {
+  {
     "id": 630,
     "name": "Ragdoll Soccer",
     "cover": "{COVER_URL}/630.png",
@@ -6452,7 +6452,7 @@
       "flash"
     ]
   },
-     {
+  {
     "id": 634,
     "name": "Switchblade",
     "cover": "{COVER_URL}/634.png",
@@ -6460,7 +6460,7 @@
     "author": "rubic",
     "authorLink": "https://rubic.itch.io/switchblade"
   },
-    {
+  {
     "id": 635,
     "name": "We Become What We Behold",
     "cover": "{COVER_URL}/635.png",
@@ -6468,7 +6468,7 @@
     "author": "Ncase",
     "authorLink": "https://ncase.itch.io/wbwwb"
   },
-   {
+  {
     "id": 636,
     "name": "DELTARUNE Fight Simulator",
     "cover": "{COVER_URL}/636.png",
@@ -6476,7 +6476,7 @@
     "author": "puskeviii",
     "authorLink": "https://deltarunesim.com/"
   },
-   {
+  {
     "id": 637,
     "name": "10 Bullets",
     "cover": "{COVER_URL}/637.png",
@@ -6498,7 +6498,7 @@
       "emulator"
     ]
   },
-    {
+  {
     "id": 639,
     "name": "Tails in An Ordinary Sonic ROM Hack",
     "cover": "{COVER_URL}/639.png",
@@ -6509,7 +6509,7 @@
       "emulator"
     ]
   },
-     {
+  {
     "id": 640,
     "name": "Amy in An Ordinary Sonic ROM Hack",
     "cover": "{COVER_URL}/640.png",
@@ -6520,7 +6520,7 @@
       "emulator"
     ]
   },
-   {
+  {
     "id": 641,
     "name": "Penguin Diner",
     "cover": "{COVER_URL}/641.png",
@@ -6547,7 +6547,7 @@
     "author": "Midway",
     "authorLink": "https://en.wikipedia.org/wiki/NBA_Jam_(1993_video_game)#Tournament_Edition",
     "special": [
-      "emulator", 
+      "emulator",
       "Arcade"
     ]
   },
@@ -6559,7 +6559,7 @@
     "author": "Midway",
     "authorLink": "https://en.wikipedia.org/wiki/Ultimate_Mortal_Kombat_3",
     "special": [
-      "emulator", 
+      "emulator",
       "Arcade"
     ]
   },
@@ -6571,7 +6571,7 @@
     "author": "Capcom",
     "authorLink": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom:_Clash_of_Super_Heroes",
     "special": [
-      "emulator", 
+      "emulator",
       "Arcade"
     ]
   },
@@ -6643,7 +6643,7 @@
       "nes"
     ]
   },
-   {
+  {
     "id": 652,
     "name": "Sonic Rush",
     "cover": "{COVER_URL}/652.png",
@@ -6655,7 +6655,7 @@
       "nds"
     ]
   },
-   {
+  {
     "id": 653,
     "name": "Sonic Rush Adventure",
     "cover": "{COVER_URL}/653.png",
@@ -6667,7 +6667,7 @@
       "nds"
     ]
   },
-   {
+  {
     "id": 654,
     "name": "Sonic Colors (DS)",
     "cover": "{COVER_URL}/654.png",
@@ -6787,7 +6787,7 @@
       "gba"
     ]
   },
-   {
+  {
     "id": 664,
     "name": "Crash Bandicoot 3: Warped",
     "cover": "{COVER_URL}/664.png",
@@ -6799,7 +6799,7 @@
       "psx"
     ]
   },
-   {
+  {
     "id": 665,
     "name": "Crash Team Racing",
     "cover": "{COVER_URL}/665.png",
@@ -6811,7 +6811,7 @@
       "psx"
     ]
   },
-    {
+  {
     "id": 666,
     "name": "Ben 10 Omniverse (DS)",
     "cover": "{COVER_URL}/666.png",
@@ -6880,7 +6880,7 @@
       "port"
     ]
   },
-   {
+  {
     "id": 672,
     "name": "Sonic 1 XL",
     "cover": "{COVER_URL}/672.png",
@@ -6891,7 +6891,7 @@
       "emulator"
     ]
   },
-     {
+  {
     "id": 673,
     "name": "Sonic 2 XL",
     "cover": "{COVER_URL}/673.png",
@@ -6910,7 +6910,7 @@
     "author": "Ben Vinegar",
     "authorLink": "https://benv.ca/"
   },
-   {
+  {
     "id": 675,
     "name": "Castlevania Circle of the Moon",
     "cover": "{COVER_URL}/675.png",
@@ -6958,7 +6958,7 @@
       "nds"
     ]
   },
-      {
+  {
     "id": 679,
     "name": "Sprunki Plushies Treatment",
     "cover": "{COVER_URL}/679.png",
@@ -6969,7 +6969,7 @@
       "incbox"
     ]
   },
-   {
+  {
     "id": 680,
     "name": "Rocket League",
     "cover": "{COVER_URL}/680.png",
@@ -6980,7 +6980,7 @@
       "port"
     ]
   },
-   {
+  {
     "id": 681,
     "name": "Iron Snout",
     "cover": "{COVER_URL}/681.png",
@@ -6988,7 +6988,7 @@
     "author": "SnoutUp",
     "authorLink": "https://snoutup.com/"
   },
-   {
+  {
     "id": 682,
     "name": "Exit Path",
     "cover": "{COVER_URL}/682.png",
@@ -6999,7 +6999,7 @@
       "flash"
     ]
   },
-   {
+  {
     "id": 683,
     "name": "Shantae",
     "cover": "{COVER_URL}/683.png",
@@ -7022,7 +7022,7 @@
       "emulator"
     ]
   },
-    {
+  {
     "id": 685,
     "name": "Sprunki Green Graveyard",
     "cover": "{COVER_URL}/685.png",
@@ -7033,7 +7033,7 @@
       "incbox"
     ]
   },
-   {
+  {
     "id": 686,
     "name": "iOS 1",
     "cover": "{COVER_URL}/686.png",
@@ -7066,7 +7066,7 @@
       "incbox"
     ]
   },
-   {
+  {
     "id": 689,
     "name": "Sonic Advance",
     "cover": "{COVER_URL}/689.png",
@@ -7078,7 +7078,7 @@
       "gba"
     ]
   },
-   {
+  {
     "id": 690,
     "name": "Sonic Advance 2",
     "cover": "{COVER_URL}/690.png",
@@ -7090,7 +7090,7 @@
       "gba"
     ]
   },
-   {
+  {
     "id": 691,
     "name": "Sonic Advance 3",
     "cover": "{COVER_URL}/691.png",
@@ -7102,7 +7102,7 @@
       "gba"
     ]
   },
-     {
+  {
     "id": 692,
     "name": "WWF No Mercy",
     "cover": "{COVER_URL}/692.png",
@@ -7114,7 +7114,7 @@
       "n64"
     ]
   },
-    {
+  {
     "id": 693,
     "name": "QWOP",
     "cover": "{COVER_URL}/693.png",
@@ -7125,7 +7125,7 @@
       "flash"
     ]
   },
-    {
+  {
     "id": 694,
     "name": "Crash Bandicoot: The Huge Adventure",
     "cover": "{COVER_URL}/694.png",
@@ -7137,7 +7137,7 @@
       "gba"
     ]
   },
-    {
+  {
     "id": 695,
     "name": "Crazy Taxi: Catch a Ride",
     "cover": "{COVER_URL}/695.png",
@@ -7149,7 +7149,7 @@
       "gba"
     ]
   },
-      {
+  {
     "id": 696,
     "name": "Jet Grind Radio",
     "cover": "{COVER_URL}/696.png",
@@ -7161,7 +7161,7 @@
       "gba"
     ]
   },
-      {
+  {
     "id": 697,
     "name": "Dragon Ball Origins",
     "cover": "{COVER_URL}/697.png",
@@ -7197,7 +7197,7 @@
       "nds"
     ]
   },
-    {
+  {
     "id": 700,
     "name": "Sprunki: Crazy's Realm Remake",
     "cover": "{COVER_URL}/700.png",
@@ -7208,7 +7208,7 @@
       "incbox"
     ]
   },
-   {
+  {
     "id": 701,
     "name": "Fatal Fury: First Contact",
     "cover": "{COVER_URL}/701.png",
@@ -7230,7 +7230,7 @@
       "emulator"
     ]
   },
-   {
+  {
     "id": 703,
     "name": "Metal Slug: 1st Mission",
     "cover": "{COVER_URL}/703.png",
@@ -7241,7 +7241,7 @@
       "emulator"
     ]
   },
-   {
+  {
     "id": 704,
     "name": "Striker Dummies",
     "cover": "{COVER_URL}/704-alt.png",
@@ -7274,9 +7274,12 @@
     "cover": "{COVER_URL}/707.png",
     "url": "{HTML_URL}/707.html",
     "author": "Chase, Kaos_Modder",
-    "authorLink": "https://websim.com/@_1_/gilla-webxr"
+    "authorLink": "https://websim.com/@_1_/gilla-webxr",
+    "special": [
+      "vr"
+    ]
   },
-   {
+  {
     "id": 708,
     "name": "Tails: Cosmic Rush",
     "cover": "{COVER_URL}/708.png",
@@ -7347,7 +7350,7 @@
       "nes"
     ]
   },
-   {
+  {
     "id": 714,
     "name": "Final Fantasy 3",
     "cover": "{COVER_URL}/714.png",
@@ -7539,7 +7542,7 @@
       "port"
     ]
   },
-    {
+  {
     "id": 731,
     "name": "007 Nightfire",
     "cover": "{COVER_URL}/731.png",
@@ -7551,7 +7554,7 @@
       "gba"
     ]
   },
-    {
+  {
     "id": 732,
     "name": "Crash Bash",
     "cover": "{COVER_URL}/732.png",
@@ -7563,7 +7566,7 @@
       "psx"
     ]
   },
-    {
+  {
     "id": 733,
     "name": "Sonic Triple Trouble",
     "cover": "{COVER_URL}/733.png",
@@ -7575,7 +7578,7 @@
       "gg"
     ]
   },
-      {
+  {
     "id": 734,
     "name": "Sonic Winter Adventures",
     "cover": "{COVER_URL}/734.png",
@@ -7597,7 +7600,7 @@
       "port"
     ]
   },
-   {
+  {
     "id": 736,
     "name": "Marvel Super Heroes vs Street Fighter",
     "cover": "{COVER_URL}/736.png",
@@ -7605,11 +7608,11 @@
     "author": "Capcom",
     "authorLink": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom:_Clash_of_Super_Heroes",
     "special": [
-      "emulator", 
+      "emulator",
       "Arcade"
     ]
   },
-    {
+  {
     "id": 737,
     "name": "Hurricane Outbreak",
     "cover": "{COVER_URL}/737.png",
@@ -7620,7 +7623,7 @@
       "port"
     ]
   },
-   {
+  {
     "id": 738,
     "name": "CATASTROPHE CROW!",
     "cover": "{COVER_URL}/738.png",
@@ -7640,7 +7643,7 @@
       "psx"
     ]
   },
-{
+  {
     "id": 740,
     "name": "Final Fantasy Tactics",
     "cover": "{COVER_URL}/740.png",
@@ -7652,7 +7655,7 @@
       "psx"
     ]
   },
-{
+  {
     "id": 741,
     "name": "Call of Duty: World at War",
     "cover": "{COVER_URL}/741.png",
@@ -7663,8 +7666,8 @@
       "emulator",
       "nds"
     ]
-},
-    {
+  },
+  {
     "id": 742,
     "name": "Sprunki Moch Treatment",
     "cover": "{COVER_URL}/742.png",
@@ -7675,7 +7678,7 @@
       "incbox"
     ]
   },
-      {
+  {
     "id": 743,
     "name": "Casualties: Unknown",
     "cover": "{COVER_URL}/743.png",
@@ -7686,12 +7689,56 @@
       "port"
     ]
   },
-    {
+  {
     "id": 744,
     "name": "Retro Bowl Ultimate",
     "cover": "{COVER_URL}/744.png",
     "url": "{HTML_URL}/744.html",
     "author": "TFM, Jaxson Bunch, Nepeta",
     "authorLink": "https://github.com/jaxsonbunch/retro-bowl-modded"
+  },
+  {
+    "id": 745,
+    "name": "Russian Gorilla Tag",
+    "cover": "{COVER_URL}/745.png",
+    "url": "{HTML_URL}/745.html",
+    "author": "mylesgamesfr",
+    "authorLink": "https://mylesgamesfr.itch.io/gorillatag",
+    "special": [
+      "vr"
+    ]
+  },
+  {
+    "id": 746,
+    "name": "Mountain Monkeys",
+    "cover": "{COVER_URL}/746.png",
+    "url": "{HTML_URL}/746.html",
+    "author": "Mortals Productions",
+    "authorLink": "https://ripvr.itch.io/mountain-monkeys",
+    "special": [
+      "vr"
+    ]
+  },
+  {
+    "id": 747,
+    "name": "Sloppy Monkey Horror",
+    "cover": "{COVER_URL}/747.png",
+    "url": "{HTML_URL}/747.html",
+    "author": "Mortals Productions",
+    "authorLink": "https://ripvr.itch.io/slopy-monkey-horror",
+    "special": [
+      "vr"
+    ]
+  },
+  {
+    "id": 748,
+    "name": "VR Darts",
+    "cover": "{COVER_URL}/748.png",
+    "url": "{HTML_URL}/748.html",
+    "author": "mulitasoft",
+    "authorLink": "https://mulitasoft.itch.io/vr-darts",
+    "special": [
+      "vr"
+    ]
   }
 ]
