@@ -7751,5 +7751,16 @@
     "special": [
       "port"
     ]
+  },
+  {
+    "id": 750,
+    "name": "Baldi's Fun New School Plus Ultimate Edition Alpha 6 2 Floor Demo",
+    "cover": "{COVER_URL}/750.png",
+    "url": "{HTML_URL}/750.html",
+    "author": "JohnsterSpaceGames",
+    "authorLink": "https://johnsterspacegames.itch.io/baldis-fun-new-school-plus-ultimate-alpha-6-2-floor-demo",
+    "special": [
+      "port"
+    ]
   }
 ]
