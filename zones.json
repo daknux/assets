@@ -5829,7 +5829,10 @@
     "cover": "{COVER_URL}/566.png",
     "url": "{HTML_URL}/566.html",
     "author": "Drud",
-    "authorLink": "https://www.newgrounds.com/portal/view/659226"
+    "authorLink": "https://www.newgrounds.com/portal/view/659226",
+    "special": [
+      "flash"
+    ]
   },
   {
     "id": 567,
@@ -7772,6 +7775,17 @@
     "authorLink": "https://www.rovio.com/",
     "special": [
       "port"
+    ]
+  },
+  {
+    "id": 752,
+    "name": "The Interactive Unstuck Experience",
+    "cover": "{COVER_URL}/752.gif",
+    "url": "{HTML_URL}/752.html",
+    "author": "bb-panzu",
+    "authorLink": "https://www.newgrounds.com/portal/view/1070271",
+    "special": [
+      "flash"
     ]
   }
 ]
